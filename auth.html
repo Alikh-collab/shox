@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тіркелу / Кіру - Аяқ киім жөндеу</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>👞 Аяқ киім жөндеу</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Басты бет</a></li>
+                <li><a href="services.html" class="nav-link">Жөндеу қызметтері</a></li>
+                <li><a href="auth.html" class="nav-link active">Тіркелу / Кіру</a></li>
+                <li><a href="profile.html" class="nav-link" id="profile-link" style="display: none;">Профиль</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="auth-section">
+            <div class="container">
+                <div class="auth-container">
+                    <div class="auth-tabs">
+                        <button class="tab-btn active" data-tab="login">Кіру</button>
+                        <button class="tab-btn" data-tab="register">Тіркелу</button>
+                    </div>
+
+                    <div class="tab-content active" id="login-tab">
+                        <form id="login-form" class="auth-form">
+                            <h3>Жүйеге кіру</h3>
+                            <div class="form-group">
+                                <label for="login-email">Email:</label>
+                                <input type="email" id="login-email" required>
+                                <span class="error-message" id="login-email-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="login-password">Құпия сөз:</label>
+                                <input type="password" id="login-password" required>
+                                <span class="error-message" id="login-password-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Кіру</button>
+                            <div class="form-message" id="login-message"></div>
+                        </form>
+                    </div>
+
+                    <div class="tab-content" id="register-tab">
+                        <form id="register-form" class="auth-form">
+                            <h3>Тіркелу</h3>
+                            <div class="form-group">
+                                <label for="register-name">Аты-жөні:</label>
+                                <input type="text" id="register-name" required>
+                                <span class="error-message" id="register-name-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-email">Email:</label>
+                                <input type="email" id="register-email" required>
+                                <span class="error-message" id="register-email-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-password">Құпия сөз:</label>
+                                <input type="password" id="register-password" required>
+                                <span class="error-message" id="register-password-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="register-confirm-password">Құпия сөзді растау:</label>
+                                <input type="password" id="register-confirm-password" required>
+                                <span class="error-message" id="register-confirm-password-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Тіркелу</button>
+                            <div class="form-message" id="register-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Аяқ киім жөндеу қызметі. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жөндеу қызметтері - Аяқ киім жөндеу</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>👞 Аяқ киім жөндеу</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Басты бет</a></li>
+                <li><a href="services.html" class="nav-link active">Жөндеу қызметтері</a></li>
+                <li><a href="auth.html" class="nav-link">Тіркелу / Кіру</a></li>
+                <li><a href="profile.html" class="nav-link" id="profile-link" style="display: none;">Профиль</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-header">
+            <div class="container">
+                <h2>Жөндеу қызметтері</h2>
+                <p>Аяқ киіміңіздің мәселесін сипаттап, фото жүктеңіз</p>
+            </div>
+        </section>
+
+        <section class="service-form" id="service-form-section">
+            <div class="container">
+                <div class="form-card">
+                    <h3>Жөндеу тапсырысы беру</h3>
+                    <form id="repair-form" class="repair-form">
+                        <div class="form-group">
+                            <label for="shoe-photo">Аяқ киімнің фотосы:</label>
+                            <input type="file" id="shoe-photo" accept="image/*" required>
+                            <div class="photo-preview" id="photo-preview"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="problem-type">Мәселе түрі:</label>
+                            <select id="problem-type" required>
+                                <option value="">Мәселені таңдаңыз</option>
+                                <option value="hole">Тесік</option>
+                                <option value="torn-sole">Жыртылған табан</option>
+                                <option value="water-leak">Су өткен</option>
+                                <option value="broken-heel">Сынған өкше</option>
+                                <option value="worn-out">Тозған</option>
+                                <option value="other">Басқа</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="problem-description">Мәселенің сипаттамасы:</label>
+                            <textarea id="problem-description" rows="4" placeholder="Мәселені толық сипаттаңыз..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-phone">Байланыс телефоны:</label>
+                            <input type="tel" id="contact-phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Тапсырыс беру</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="login-prompt" id="login-prompt" style="display: none;">
+            <div class="container">
+                <div class="prompt-card">
+                    <h3>Тапсырыс беру үшін кіріңіз</h3>
+                    <p>Тапсырыс беру үшін алдымен жүйеге кіру немесе тіркелу қажет</p>
+                    <a href="auth.html" class="btn btn-primary">Кіру / Тіркелу</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Аяқ киім жөндеу қызметі. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

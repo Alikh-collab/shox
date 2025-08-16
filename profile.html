@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль - Аяқ киім жөндеу</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>👞 Аяқ киім жөндеу</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Басты бет</a></li>
+                <li><a href="services.html" class="nav-link">Жөндеу қызметтері</a></li>
+                <li><a href="auth.html" class="nav-link">Тіркелу / Кіру</a></li>
+                <li><a href="profile.html" class="nav-link active" id="profile-link">Профиль</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="profile-section">
+            <div class="container">
+                <div class="profile-header">
+                    <h2>Менің профилім</h2>
+                    <div class="profile-info">
+                        <p><strong>Аты-жөні:</strong> <span id="user-name"></span></p>
+                        <p><strong>Email:</strong> <span id="user-email"></span></p>
+                    </div>
+                    <button class="btn btn-secondary" id="logout-btn">Шығу</button>
+                </div>
+
+                <div class="orders-section">
+                    <h3>Менің тапсырыстарым</h3>
+                    <div id="orders-container" class="orders-container">
+                        <!-- Orders will be loaded here -->
+                    </div>
+                    <div id="no-orders" class="no-orders" style="display: none;">
+                        <p>Әзірше тапсырыстарыңыз жоқ</p>
+                        <a href="services.html" class="btn btn-primary">Тапсырыс беру</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Аяқ киім жөндеу қызметі. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
